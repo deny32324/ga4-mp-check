@@ -1,0 +1,29 @@
+[
+  {
+    "client_id": "123456789.1700000000",
+    "app_instance_id": "abcdef0123456789abcdef0123456789",
+    "user_properties": {
+      "favourite_product_category_name": {"value": "outdoor equipment and camping gear"},
+      "favourite_store": {"value": "Downtown flagship store, 5th Avenue NY"},
+      "user_id": {"value": "42"}
+    },
+    "events": [
+      {"name": "session_start", "params": {"engagement_time_msec": 1}},
+      {"name": "ga_custom_event", "params": {"engagement_time_msec": 1}},
+      {"name": "1st-signup", "params": {"engagement_time_msec": 1}},
+      {
+        "name": "purchase",
+        "params": {
+          "value": "59.98",
+          "engagement_time_msec": 100,
+          "items": [{"price": 29.99, "quantity": 2}]
+        }
+      }
+    ]
+  },
+  {
+    "events": [
+      {"name": "page_view", "timestamp_micros": 1000000000000000}
+    ]
+  }
+]
