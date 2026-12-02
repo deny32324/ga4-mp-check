@@ -1,0 +1,22 @@
+{
+  "client_id": "123456789.1700000000",
+  "user_id": "user-42",
+  "user_properties": {
+    "customer_tier": {"value": "gold"}
+  },
+  "events": [
+    {
+      "name": "purchase",
+      "params": {
+        "transaction_id": "T-1001",
+        "currency": "USD",
+        "value": 59.98,
+        "session_id": "1700000000",
+        "engagement_time_msec": 100,
+        "items": [
+          {"item_id": "SKU-1", "item_name": "T-shirt", "price": 29.99, "quantity": 2}
+        ]
+      }
+    }
+  ]
+}
